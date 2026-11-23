@@ -1,0 +1,41 @@
+MOVIE ETL + EDA RESULTS
+Total movies: 40
+Movies with IMDb ratings: 40
+
+TOP RATED MOVIES
+Star Wars: Episode V - The Empire Strikes Back (1980): 8.7/10
+Star Wars: Episode IV - A New Hope (1977): 8.6/10
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964): 8.3/10
+Star Wars: Episode VI - Return of the Jedi (1983): 8.3/10
+In the Mood for Love (2001): 8.0/10
+Star Trek (2009): 7.9/10
+Rogue One: A Star Wars Story (2016): 7.8/10
+Star Trek II: The Wrath of Khan (1982): 7.7/10
+Star Trek Into Darkness (2013): 7.7/10
+Star Wars: Episode III - Revenge of the Sith (2005): 7.7/10
+
+MOST COMMON GENRES
+Adventure: 22
+Action: 20
+Comedy: 17
+Drama: 13
+Romance: 13
+Sci-Fi: 10
+Fantasy: 8
+Music: 2
+Biography: 2
+Crime: 2
+
+AVERAGE RATING BY GENRE
+War: 8.30/10
+Sci-Fi: 7.51/10
+Fantasy: 7.44/10
+Adventure: 7.30/10
+Action: 7.22/10
+Drama: 7.15/10
+Romance: 7.13/10
+History: 7.10/10
+Comedy: 7.01/10
+Music: 6.95/10
+
+These results only describe the movies we collected.
