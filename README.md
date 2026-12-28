@@ -1,7 +1,7 @@
 # Movie ETL + EDA Project
 
-**Programming for AI (PAI) – Group Project**
-
+***Programming for AI (PAI) – Group Project***
+                                                           
 ## Introduction
 This project collects movie data from the OMDb API using Python. We validate and clean the data, save it in CSV and SQLite formats, and analyze movie ratings and genres. We also created a simple Streamlit web app to display the results.
 
@@ -26,7 +26,7 @@ This project collects movie data from the OMDb API using Python. We validate and
 ## Requirements
 
 - Python 3.10 or newer
-- OMDb API key
+- OMDb API key        
 
 Install the required libraries:
 
