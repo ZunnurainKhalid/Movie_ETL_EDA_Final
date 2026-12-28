@@ -22,6 +22,7 @@ This project collects movie data from the OMDb API using Python. We validate and
 | 3 | load.py, main.py | Saving data and running pipeline |
 | 4 | eda.py, app.py | Data analysis and web app |
 
+
 ## Requirements
 
 - Python 3.10 or newer
