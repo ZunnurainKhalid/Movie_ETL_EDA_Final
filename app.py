@@ -8,7 +8,9 @@ from extract import extract_movies, SEARCH_WORDS
 from transform import clean_movies
 from load import save_movies, OUTPUT
 from eda import analyze_movies
+from dotenv import load_dotenv
 
+load_dotenv()
 st.set_page_config(page_title="Movie ETL + EDA", page_icon="🎬")
 st.title("🎬 Movie ETL + EDA")
 st.write("We collected movie data from OMDb, cleaned it, and analyzed ratings and genres.")
@@ -57,16 +59,17 @@ else:
 st.subheader("Collect new movie data")
 
 # Read the key from deployment settings, or allow manual entry locally.
-api_key = os.getenv("OMDB_API_KEY", "")
+api_key = st.text_input("Enter your OMDb API key", type="password")
+
+if not api_key:
+    api_key = os.getenv("OMDB_API_KEY", "")
+
 if not api_key:
     try:
         api_key = st.secrets.get("OMDB_API_KEY", "")
     except (FileNotFoundError, KeyError):
         api_key = ""
-
-if not api_key:
-    api_key = st.text_input("OMDb API key", type="password")
-
+        
 words = st.text_input("Search words", value=", ".join(SEARCH_WORDS))
 limit = st.number_input("Number of movies", min_value=10, max_value=60, value=40, step=10)
 
