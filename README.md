@@ -39,7 +39,7 @@ Run the project:
 python main.py
 ```
 
-Enter your OMDb API key when requested.
+Create a .env file using .env.example as a template and enter your OMDb API key before running main.py.
 
 ## Output Files
 
