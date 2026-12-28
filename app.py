@@ -1,4 +1,4 @@
-"""Simple website to view and run our movie ETL + EDA project."""
+"""Simple website to view and run our movie ETL + EDA project. """
 
 import os
 import pandas as pd
