@@ -2,6 +2,7 @@
 
 import os
 
+from dotenv import load_dotenv
 from extract import extract_movies
 from transform import clean_movies
 from load import save_movies
@@ -9,6 +10,7 @@ from eda import analyze_movies
 
 
 def main():
+    load_dotenv()
     print("Movie ETL + EDA Project")
     api_key = os.getenv("OMDB_API_KEY") or input("Enter your OMDb API key: ").strip()
     if not api_key:
